@@ -1,2 +1,2 @@
-![Spark daemon start up](http://tinypic.com/r/aff3gh/9)
+(http://i66.tinypic.com/aff3gh.png)
 
